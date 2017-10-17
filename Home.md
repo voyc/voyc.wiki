@@ -1,6 +1,6 @@
 Welcome to the voyc wiki!
 
-###todo:
+### todo:
 * cron scripts are updated; push to git, pull to dev, copy to local
 * find original create database sql
 * make when a separate project
